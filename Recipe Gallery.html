@@ -1,0 +1,1536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pakistani Dastarkhwan | Authentic Regional Recipes</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+    <style>
+        /* CSS Variables for Theming */
+        :root {
+            --primary: #D35400;
+            --secondary: #27AE60;
+            --accent: #F39C12;
+            --text: #2C3E50;
+            --text-light: #7F8C8D;
+            --background: #FFFFFF;
+            --surface: #F9F9F9;
+            --card: #FFFFFF;
+            --border: #ECF0F1;
+            --shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            --transition: all 0.3s ease;
+            --radius: 12px;
+        }
+
+        .dark-mode {
+            --primary: #E67E22;
+            --secondary: #2ECC71;
+            --accent: #F1C40F;
+            --text: #ECF0F1;
+            --text-light: #BDC3C7;
+            --background: #1A1A1A;
+            --surface: #2C2C2C;
+            --card: #2C2C2C;
+            --border: #34495E;
+            --shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3), 0 4px 6px -2px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background-color: var(--background);
+            transition: var(--transition);
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+
+        h1 {
+            font-size: 3rem;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+        }
+
+        h3 {
+            font-size: 1.8rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+            color: var(--text-light);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 24px;
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: var(--transition);
+            font-size: 0.9rem;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            border: 1px solid var(--primary);
+            color: var(--primary);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--primary);
+            color: white;
+        }
+
+        .section {
+            padding: 100px 0;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-header p {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Header & Navigation */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: var(--background);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            z-index: 1000;
+            transition: var(--transition);
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .nav-links {
+            display: flex;
+        }
+
+        .nav-links li {
+            margin-left: 40px;
+        }
+
+        .nav-links a {
+            font-weight: 500;
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--primary);
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .theme-toggle {
+            background: none;
+            border: none;
+            cursor: pointer;
+            color: var(--text);
+            font-size: 1.2rem;
+            transition: var(--transition);
+        }
+
+        .theme-toggle:hover {
+            color: var(--primary);
+            transform: rotate(30deg);
+        }
+
+        .hamburger {
+            display: none;
+            cursor: pointer;
+            font-size: 1.5rem;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding-top: 150px;
+            padding-bottom: 80px;
+            background: linear-gradient(135deg, var(--surface) 0%, var(--background) 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-content {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+        }
+
+        .hero-text {
+            flex: 1;
+        }
+
+        .hero-image {
+            flex: 1;
+            position: relative;
+        }
+
+        .hero-image img {
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            transform: perspective(1000px) rotateY(-5deg);
+            transition: var(--transition);
+        }
+
+        .hero-image:hover img {
+            transform: perspective(1000px) rotateY(0);
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background-color: var(--accent);
+            color: var(--text);
+            padding: 8px 16px;
+            border-radius: 50px;
+            font-weight: 500;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            line-height: 1.1;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            max-width: 500px;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .stat {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 5px;
+        }
+
+        .stat-text {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--text-light);
+        }
+
+        /* Regions Section */
+        .regions {
+            background-color: var(--surface);
+        }
+
+        .regions-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .region-card {
+            background-color: var(--card);
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            text-align: center;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .region-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.3s ease;
+        }
+
+        .region-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .region-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .region-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .region-content {
+            padding: 25px;
+        }
+
+        .region-name {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            color: var(--primary);
+        }
+
+        .region-description {
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+        }
+
+        .region-dishes {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            justify-content: center;
+        }
+
+        .dish-tag {
+            background-color: var(--surface);
+            color: var(--text);
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+
+        /* Categories Section */
+        .categories {
+            background-color: var(--background);
+        }
+
+        .categories-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+        }
+
+        .category-card {
+            background-color: var(--card);
+            padding: 30px 20px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            text-align: center;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .category-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.3s ease;
+        }
+
+        .category-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .category-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .category-icon {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        .category-card h3 {
+            margin-bottom: 10px;
+        }
+
+        .category-count {
+            display: inline-block;
+            background-color: var(--surface);
+            color: var(--text-light);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            margin-top: 10px;
+        }
+
+        /* Recipe Gallery Section */
+        .recipe-gallery-container {
+            display: flex;
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .featured-recipe {
+            flex: 1;
+            position: sticky;
+            top: 120px;
+            height: fit-content;
+        }
+
+        .featured-recipe-card {
+            background-color: var(--card);
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .featured-recipe-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .featured-image {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+        }
+
+        .featured-content {
+            padding: 30px;
+        }
+
+        .recipe-meta {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .meta-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        .recipe-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .tag {
+            background-color: var(--surface);
+            color: var(--text);
+            padding: 6px 12px;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+
+        .recipe-gallery {
+            flex: 1;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 30px;
+            max-height: 800px;
+            overflow-y: auto;
+            padding-right: 10px;
+        }
+
+        .recipe-gallery::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        .recipe-gallery::-webkit-scrollbar-track {
+            background: var(--surface);
+            border-radius: 10px;
+        }
+
+        .recipe-gallery::-webkit-scrollbar-thumb {
+            background: var(--primary);
+            border-radius: 10px;
+        }
+
+        .recipe-card {
+            background-color: var(--card);
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            cursor: pointer;
+        }
+
+        .recipe-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .recipe-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .recipe-content {
+            padding: 20px;
+        }
+
+        .recipe-title {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+
+        .recipe-description {
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        .recipe-meta-small {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.8rem;
+            color: var(--text-light);
+        }
+
+        /* Category Pages */
+        .category-page {
+            display: none;
+        }
+
+        .category-page.active {
+            display: block;
+        }
+
+        .category-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 40px;
+        }
+
+        .back-btn {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--primary);
+            font-weight: 500;
+            cursor: pointer;
+        }
+
+        /* Newsletter Section */
+        .newsletter {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: white;
+            text-align: center;
+        }
+
+        .newsletter h2 {
+            color: white;
+        }
+
+        .newsletter p {
+            color: rgba(255, 255, 255, 0.8);
+            max-width: 600px;
+            margin: 0 auto 30px;
+        }
+
+        .newsletter-form {
+            display: flex;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .newsletter-input {
+            flex: 1;
+            padding: 15px 20px;
+            border: none;
+            border-radius: 50px 0 0 50px;
+            font-family: inherit;
+            font-size: 1rem;
+        }
+
+        .newsletter-input:focus {
+            outline: none;
+        }
+
+        .newsletter-btn {
+            background-color: var(--accent);
+            color: var(--text);
+            border: none;
+            padding: 0 30px;
+            border-radius: 0 50px 50px 0;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .newsletter-btn:hover {
+            background-color: white;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--surface);
+            padding: 80px 0 30px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 50px;
+            margin-bottom: 60px;
+        }
+
+        .footer-column h3 {
+            color: var(--text);
+            margin-bottom: 25px;
+            font-size: 1.3rem;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: var(--text-light);
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--primary);
+            padding-left: 5px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: var(--card);
+            border-radius: 50%;
+            transition: var(--transition);
+        }
+
+        .social-links a:hover {
+            background-color: var(--primary);
+            color: white;
+            transform: translateY(-5px);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid var(--border);
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        /* Animation Elements */
+        .floating-animation {
+            position: absolute;
+            z-index: -1;
+        }
+
+        .animation-1 {
+            top: 10%;
+            left: 5%;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .animation-2 {
+            bottom: 20%;
+            right: 10%;
+            animation: float 8s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-20px);
+            }
+            100% {
+                transform: translateY(0px);
+            }
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 992px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+            
+            h2 {
+                font-size: 2rem;
+            }
+            
+            .hero-content {
+                flex-direction: column;
+                gap: 40px;
+            }
+            
+            .recipe-gallery-container {
+                flex-direction: column;
+            }
+            
+            .featured-recipe {
+                position: static;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hamburger {
+                display: block;
+            }
+            
+            .nav-links {
+                position: fixed;
+                top: 80px;
+                left: -100%;
+                width: 100%;
+                height: calc(100vh - 80px);
+                background-color: var(--background);
+                flex-direction: column;
+                align-items: center;
+                justify-content: flex-start;
+                padding-top: 50px;
+                transition: var(--transition);
+            }
+            
+            .nav-links.active {
+                left: 0;
+            }
+            
+            .nav-links li {
+                margin: 15px 0;
+            }
+            
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .newsletter-form {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .newsletter-input, .newsletter-btn {
+                border-radius: 50px;
+                width: 100%;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .section {
+                padding: 70px 0;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            h2 {
+                font-size: 1.8rem;
+            }
+            
+            .hero-stats {
+                flex-direction: column;
+                gap: 20px;
+            }
+            
+            .recipe-gallery {
+                grid-template-columns: 1fr;
+            }
+            
+            .regions-grid, .categories-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">Pakistani Dastarkhwan</a>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#regions">Regions</a></li>
+                    <li><a href="#categories">Categories</a></li>
+                    <li><a href="#recipes">Recipes</a></li>
+                    <li><a href="#about">About</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="theme-toggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <div class="hamburger">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <span class="hero-badge">Authentic Pakistani Cuisine</span>
+                    <h1>Taste the Flavors of Pakistan</h1>
+                    <p>Discover traditional recipes from every region of Pakistan, from the spicy curries of Punjab to the aromatic biryanis of Sindh and the savory kebabs of Khyber Pakhtunkhwa.</p>
+                    <div class="hero-buttons">
+                        <a href="#recipes" class="btn">Explore Recipes</a>
+                        <a href="#regions" class="btn btn-secondary">Discover Regions</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <div class="stat-number">150+</div>
+                            <div class="stat-text">Authentic Recipes</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">8</div>
+                            <div class="stat-text">Pakistani Regions</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">50+</div>
+                            <div class="stat-text">Traditional Dishes</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1071&q=80" alt="Traditional Pakistani Food">
+                    <div class="floating-animation animation-1">
+                        <lottie-player src="https://assets2.lottiefiles.com/packages/lf20_sk5h1kfn.json" background="transparent" speed="1" style="width: 150px; height: 150px;" loop autoplay></lottie-player>
+                    </div>
+                    <div class="floating-animation animation-2">
+                        <lottie-player src="https://assets1.lottiefiles.com/packages/lf20_0cmdhxfh.json" background="transparent" speed="1" style="width: 100px; height: 100px;" loop autoplay></lottie-player>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Regions Section -->
+    <section class="section regions" id="regions">
+        <div class="container">
+            <div class="section-header">
+                <h2>Pakistani Regional Cuisines</h2>
+                <p>Each region of Pakistan offers unique flavors and culinary traditions that reflect its culture and history.</p>
+            </div>
+            <div class="regions-grid" id="regions-grid">
+                <!-- Regions will be generated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="section categories" id="categories">
+        <div class="container">
+            <div class="section-header">
+                <h2>Recipe Categories</h2>
+                <p>Browse our collection of authentic Pakistani recipes organized by category.</p>
+            </div>
+            <div class="categories-grid" id="categories-grid">
+                <!-- Categories will be generated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Recipe Gallery Section -->
+    <section class="section recipes" id="recipes">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Pakistani Recipes</h2>
+                <p>Discover our most popular and traditional recipes from across Pakistan.</p>
+            </div>
+            <div class="recipe-gallery-container">
+                <div class="featured-recipe">
+                    <div class="featured-recipe-card">
+                        <img id="featured-image" src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1071&q=80" alt="Featured Recipe" class="featured-image">
+                        <div class="featured-content">
+                            <h3 id="featured-title">Chicken Biryani</h3>
+                            <div class="recipe-meta">
+                                <div class="meta-item">
+                                    <i class="fas fa-clock"></i>
+                                    <span id="featured-time">90 mins</span>
+                                </div>
+                                <div class="meta-item">
+                                    <i class="fas fa-user-friends"></i>
+                                    <span id="featured-servings">6 servings</span>
+                                </div>
+                                <div class="meta-item">
+                                    <i class="fas fa-signal"></i>
+                                    <span id="featured-difficulty">Medium</span>
+                                </div>
+                            </div>
+                            <div class="recipe-tags" id="featured-tags">
+                                <span class="tag">Punjab</span>
+                                <span class="tag">Main Course</span>
+                                <span class="tag">Spicy</span>
+                            </div>
+                            <p id="featured-description">A fragrant rice dish with layers of marinated chicken, aromatic basmati rice, and a blend of traditional spices. This iconic Pakistani dish is a celebration of flavors.</p>
+                            <a href="#" class="btn">View Full Recipe</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="recipe-gallery" id="recipe-gallery">
+                    <!-- Recipe cards will be generated by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Pages -->
+    <section class="section category-pages" id="category-pages">
+        <div class="container">
+            <!-- Main Courses Page -->
+            <div class="category-page" id="main-courses-page">
+                <div class="category-header">
+                    <h2>Main Courses</h2>
+                    <div class="back-btn" id="back-from-main">
+                        <i class="fas fa-arrow-left"></i> Back to Categories
+                    </div>
+                </div>
+                <div class="recipe-gallery" id="main-courses-gallery">
+                    <!-- Main course recipes will be generated by JavaScript -->
+                </div>
+            </div>
+
+            <!-- Desserts Page -->
+            <div class="category-page" id="desserts-page">
+                <div class="category-header">
+                    <h2>Traditional Desserts</h2>
+                    <div class="back-btn" id="back-from-desserts">
+                        <i class="fas fa-arrow-left"></i> Back to Categories
+                    </div>
+                </div>
+                <div class="recipe-gallery" id="desserts-gallery">
+                    <!-- Dessert recipes will be generated by JavaScript -->
+                </div>
+            </div>
+
+            <!-- Breads Page -->
+            <div class="category-page" id="breads-page">
+                <div class="category-header">
+                    <h2>Traditional Breads</h2>
+                    <div class="back-btn" id="back-from-breads">
+                        <i class="fas fa-arrow-left"></i> Back to Categories
+                    </div>
+                </div>
+                <div class="recipe-gallery" id="breads-gallery">
+                    <!-- Bread recipes will be generated by JavaScript -->
+                </div>
+            </div>
+
+            <!-- Appetizers Page -->
+            <div class="category-page" id="appetizers-page">
+                <div class="category-header">
+                    <h2>Appetizers & Snacks</h2>
+                    <div class="back-btn" id="back-from-appetizers">
+                        <i class="fas fa-arrow-left"></i> Back to Categories
+                    </div>
+                </div>
+                <div class="recipe-gallery" id="appetizers-gallery">
+                    <!-- Appetizer recipes will be generated by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="section newsletter">
+        <div class="container">
+            <div class="section-header">
+                <h2>Join Our Food Community</h2>
+                <p>Subscribe to our newsletter and get weekly Pakistani recipe inspiration, cooking tips, and exclusive content delivered to your inbox.</p>
+            </div>
+            <form class="newsletter-form">
+                <input type="email" class="newsletter-input" placeholder="Your email address" required>
+                <button type="submit" class="newsletter-btn">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Pakistani Dastarkhwan</h3>
+                    <p>Discover, create, and share authentic Pakistani recipes with our community of food lovers.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Explore</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#regions">Regions</a></li>
+                        <li><a href="#categories">Categories</a></li>
+                        <li><a href="#recipes">Recipes</a></li>
+                        <li><a href="#about">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Categories</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" data-category="main-courses">Main Courses</a></li>
+                        <li><a href="#" data-category="desserts">Desserts</a></li>
+                        <li><a href="#" data-category="breads">Breads</a></li>
+                        <li><a href="#" data-category="appetizers">Appetizers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-envelope"></i> contact@pakistanidastarkhwan.com</li>
+                        <li><i class="fas fa-phone"></i> +92 300 1234567</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Lahore, Pakistan</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Pakistani Dastarkhwan. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Recipe Data - Pakistani Cuisine Focus
+        const recipes = [
+            {
+                id: 1,
+                title: "Chicken Biryani",
+                description: "A fragrant rice dish with layers of marinated chicken, aromatic basmati rice, and a blend of traditional spices.",
+                image: "https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1071&q=80",
+                time: "90 mins",
+                servings: "6 servings",
+                difficulty: "Medium",
+                tags: ["Punjab", "Main Course", "Spicy"],
+                category: "main-courses",
+                region: "punjab"
+            },
+            {
+                id: 2,
+                title: "Seekh Kebabs",
+                description: "Minced meat kebabs seasoned with traditional spices and grilled to perfection.",
+                image: "https://images.unsplash.com/photo-1594041680534-e8c8cdebd659?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1064&q=80",
+                time: "45 mins",
+                servings: "4 servings",
+                difficulty: "Medium",
+                tags: ["KPK", "Appetizer", "Grilled"],
+                category: "appetizers",
+                region: "kpk"
+            },
+            {
+                id: 3,
+                title: "Nihari",
+                description: "A slow-cooked meat stew, traditionally eaten for breakfast in Pakistan.",
+                image: "https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80",
+                time: "6 hours",
+                servings: "6 servings",
+                difficulty: "Hard",
+                tags: ["Punjab", "Main Course", "Slow Cooked"],
+                category: "main-courses",
+                region: "punjab"
+            },
+            {
+                id: 4,
+                title: "Gulab Jamun",
+                description: "Sweet, soft milk-solid balls soaked in rose-flavored sugar syrup.",
+                image: "https://images.unsplash.com/photo-1563724292874-36a79c6b31ff?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80",
+                time: "60 mins",
+                servings: "8 servings",
+                difficulty: "Medium",
+                tags: ["Sindh", "Dessert", "Sweet"],
+                category: "desserts",
+                region: "sindh"
+            },
+            {
+                id: 5,
+                title: "Chapli Kebab",
+                description: "Spiced minced meat patties, a specialty of Khyber Pakhtunkhwa.",
+                image: "https://images.unsplash.com/photo-1603360946369-dc9bb6258143?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80",
+                time: "40 mins",
+                servings: "4 servings",
+                difficulty: "Medium",
+                tags: ["KPK", "Main Course", "Spicy"],
+                category: "main-courses",
+                region: "kpk"
+            },
+            {
+                id: 6,
+                title: "Sajji",
+                description: "Whole lamb or chicken marinated in salt and roasted over coals.",
+                image: "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1180&q=80",
+                time: "3 hours",
+                servings: "8 servings",
+                difficulty: "Hard",
+                tags: ["Balochistan", "Main Course", "Roasted"],
+                category: "main-courses",
+                region: "balochistan"
+            },
+            {
+                id: 7,
+                title: "Aloo Paratha",
+                description: "Whole wheat flatbread stuffed with spiced potato filling.",
+                image: "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80",
+                time: "45 mins",
+                servings: "4 servings",
+                difficulty: "Easy",
+                tags: ["Punjab", "Bread", "Breakfast"],
+                category: "breads",
+                region: "punjab"
+            },
+            {
+                id: 8,
+                title: "Haleem",
+                description: "A rich stew of lentils, wheat, and meat, slow-cooked for hours.",
+                image: "https://images.unsplash.com/photo-1541519227354-08fa5d50c44d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1064&q=80",
+                time: "8 hours",
+                servings: "6 servings",
+                difficulty: "Hard",
+                tags: ["Hyderabad", "Main Course", "Slow Cooked"],
+                category: "main-courses",
+                region: "sindh"
+            }
+        ];
+
+        // Regions Data
+        const regions = [
+            {
+                id: "punjab",
+                name: "Punjab",
+                description: "The heartland of Pakistani cuisine with rich, buttery dishes and robust flavors.",
+                image: "https://images.unsplash.com/photo-1594041680534-e8c8cdebd659?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1064&q=80",
+                dishes: ["Biryani", "Karahi", "Nihari", "Saag", "Makki di Roti"]
+            },
+            {
+                id: "sindh",
+                name: "Sindh",
+                description: "Known for its spicy and aromatic dishes with influences from Mughlai cuisine.",
+                image: "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1081&q=80",
+                dishes: ["Sindhi Biryani", "Sai Bhaji", "Koki", "Pallo Machi"]
+            },
+            {
+                id: "kpk",
+                name: "Khyber Pakhtunkhwa",
+                description: "Famous for its meat-centric dishes and robust, simple flavors.",
+                image: "https://images.unsplash.com/photo-1603360946369-dc9bb6258143?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80",
+                dishes: ["Chapli Kebab", "Shinwari Karahi", "Peshawari Naan", "Kabuli Pulao"]
+            },
+            {
+                id: "balochistan",
+                name: "Balochistan",
+                description: "Known for its simple yet flavorful dishes, often featuring roasted meats.",
+                image: "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1180&q=80",
+                dishes: ["Sajji", "Kaak", "Landi", "Dampukht"]
+            },
+            {
+                id: "kashmir",
+                name: "Azad Kashmir",
+                description: "Mountain cuisine with warming dishes perfect for cold weather.",
+                image: "https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1071&q=80",
+                dishes: ["Rogan Josh", "Gushtaba", "Yakhni", "Kashmiri Pulao"]
+            },
+            {
+                id: "gilgit",
+                name: "Gilgit-Baltistan",
+                description: "High-altitude cuisine with simple, nourishing dishes.",
+                image: "https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80",
+                dishes: ["Harissa", "Chapshuro", "Butter Tea", "Gyal"]
+            }
+        ];
+
+        // Categories Data
+        const categories = [
+            {
+                id: "main-courses",
+                name: "Main Courses",
+                icon: "fas fa-utensils",
+                count: "45 recipes",
+                description: "Hearty and satisfying dishes for any occasion"
+            },
+            {
+                id: "desserts",
+                name: "Traditional Desserts",
+                icon: "fas fa-cookie-bite",
+                count: "28 recipes",
+                description: "Sweet treats and traditional Pakistani desserts"
+            },
+            {
+                id: "breads",
+                name: "Traditional Breads",
+                icon: "fas fa-bread-slice",
+                count: "22 recipes",
+                description: "Various types of traditional Pakistani breads"
+            },
+            {
+                id: "appetizers",
+                name: "Appetizers & Snacks",
+                icon: "fas fa-apple-alt",
+                count: "35 recipes",
+                description: "Delicious starters and snacks for any gathering"
+            },
+            {
+                id: "beverages",
+                name: "Traditional Drinks",
+                icon: "fas fa-glass-whiskey",
+                count: "15 recipes",
+                description: "Refreshing traditional Pakistani beverages"
+            },
+            {
+                id: "vegetarian",
+                name: "Vegetarian Dishes",
+                icon: "fas fa-leaf",
+                count: "30 recipes",
+                description: "Flavorful plant-based Pakistani recipes"
+            }
+        ];
+
+        // DOM Elements
+        const themeToggle = document.getElementById('theme-toggle');
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+        const recipeGallery = document.getElementById('recipe-gallery');
+        const featuredImage = document.getElementById('featured-image');
+        const featuredTitle = document.getElementById('featured-title');
+        const featuredTime = document.getElementById('featured-time');
+        const featuredServings = document.getElementById('featured-servings');
+        const featuredDifficulty = document.getElementById('featured-difficulty');
+        const featuredTags = document.getElementById('featured-tags');
+        const featuredDescription = document.getElementById('featured-description');
+        const regionsGrid = document.getElementById('regions-grid');
+        const categoriesGrid = document.getElementById('categories-grid');
+
+        // Initialize the page
+        function init() {
+            // Set initial theme
+            if (localStorage.getItem('theme') === 'dark') {
+                document.body.classList.add('dark-mode');
+                themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
+            }
+
+            // Generate regions
+            renderRegions();
+
+            // Generate categories
+            renderCategories();
+
+            // Generate recipe cards
+            renderRecipeCards();
+
+            // Set initial featured recipe
+            setFeaturedRecipe(0);
+
+            // Add event listeners
+            themeToggle.addEventListener('click', toggleTheme);
+            hamburger.addEventListener('click', toggleMobileMenu);
+            
+            // Add back button event listeners
+            document.querySelectorAll('.back-btn').forEach(btn => {
+                btn.addEventListener('click', showCategories);
+            });
+            
+            // Add category navigation from footer
+            document.querySelectorAll('.footer-links a[data-category]').forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    showCategoryPage(this.getAttribute('data-category'));
+                });
+            });
+        }
+
+        // Toggle dark/light mode
+        function toggleTheme() {
+            document.body.classList.toggle('dark-mode');
+            
+            if (document.body.classList.contains('dark-mode')) {
+                localStorage.setItem('theme', 'dark');
+                themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
+            } else {
+                localStorage.setItem('theme', 'light');
+                themeToggle.innerHTML = '<i class="fas fa-moon"></i>';
+            }
+        }
+
+        // Toggle mobile menu
+        function toggleMobileMenu() {
+            navLinks.classList.toggle('active');
+        }
+
+        // Render regions in the regions grid
+        function renderRegions() {
+            regionsGrid.innerHTML = '';
+            
+            regions.forEach(region => {
+                const regionCard = document.createElement('div');
+                regionCard.className = 'region-card';
+                regionCard.innerHTML = `
+                    <img src="${region.image}" alt="${region.name}" class="region-image">
+                    <div class="region-content">
+                        <h3 class="region-name">${region.name}</h3>
+                        <p class="region-description">${region.description}</p>
+                        <div class="region-dishes">
+                            ${region.dishes.map(dish => `<span class="dish-tag">${dish}</span>`).join('')}
+                        </div>
+                    </div>
+                `;
+                
+                regionsGrid.appendChild(regionCard);
+            });
+        }
+
+        // Render categories in the categories grid
+        function renderCategories() {
+            categoriesGrid.innerHTML = '';
+            
+            categories.forEach(category => {
+                const categoryCard = document.createElement('div');
+                categoryCard.className = 'category-card';
+                categoryCard.setAttribute('data-category', category.id);
+                categoryCard.innerHTML = `
+                    <div class="category-icon">
+                        <i class="${category.icon}"></i>
+                    </div>
+                    <h3>${category.name}</h3>
+                    <p>${category.description}</p>
+                    <span class="category-count">${category.count}</span>
+                `;
+                
+                categoryCard.addEventListener('click', () => {
+                    showCategoryPage(category.id);
+                });
+                
+                categoriesGrid.appendChild(categoryCard);
+            });
+        }
+
+        // Render recipe cards in the gallery
+        function renderRecipeCards() {
+            recipeGallery.innerHTML = '';
+            
+            recipes.forEach((recipe, index) => {
+                const recipeCard = document.createElement('div');
+                recipeCard.className = 'recipe-card';
+                recipeCard.innerHTML = `
+                    <img src="${recipe.image}" alt="${recipe.title}" class="recipe-image">
+                    <div class="recipe-content">
+                        <h3 class="recipe-title">${recipe.title}</h3>
+                        <p class="recipe-description">${recipe.description}</p>
+                        <div class="recipe-meta-small">
+                            <span><i class="fas fa-clock"></i> ${recipe.time}</span>
+                            <span><i class="fas fa-user-friends"></i> ${recipe.servings}</span>
+                            <span><i class="fas fa-signal"></i> ${recipe.difficulty}</span>
+                        </div>
+                    </div>
+                `;
+                
+                recipeCard.addEventListener('click', () => {
+                    setFeaturedRecipe(index);
+                    // Scroll to top of featured recipe on mobile
+                    if (window.innerWidth < 992) {
+                        document.querySelector('.featured-recipe').scrollIntoView({ behavior: 'smooth' });
+                    }
+                });
+                
+                recipeGallery.appendChild(recipeCard);
+            });
+        }
+
+        // Set featured recipe
+        function setFeaturedRecipe(index) {
+            const recipe = recipes[index];
+            
+            featuredImage.src = recipe.image;
+            featuredImage.alt = recipe.title;
+            featuredTitle.textContent = recipe.title;
+            featuredTime.textContent = recipe.time;
+            featuredServings.textContent = recipe.servings;
+            featuredDifficulty.textContent = recipe.difficulty;
+            featuredDescription.textContent = recipe.description;
+            
+            // Update tags
+            featuredTags.innerHTML = '';
+            recipe.tags.forEach(tag => {
+                const tagElement = document.createElement('span');
+                tagElement.className = 'tag';
+                tagElement.textContent = tag;
+                featuredTags.appendChild(tagElement);
+            });
+            
+            // Update active state in gallery
+            document.querySelectorAll('.recipe-card').forEach((card, i) => {
+                if (i === index) {
+                    card.style.border = `2px solid var(--primary)`;
+                } else {
+                    card.style.border = 'none';
+                }
+            });
+        }
+
+        // Show category page
+        function showCategoryPage(categoryId) {
+            // Hide all category pages
+            document.querySelectorAll('.category-page').forEach(page => {
+                page.classList.remove('active');
+            });
+            
+            // Show selected category page
+            document.getElementById(`${categoryId}-page`).classList.add('active');
+            
+            // Scroll to category pages section
+            document.getElementById('category-pages').scrollIntoView({ behavior: 'smooth' });
+            
+            // Populate category gallery
+            const categoryGallery = document.getElementById(`${categoryId}-gallery`);
+            categoryGallery.innerHTML = '';
+            
+            const categoryRecipes = recipes.filter(recipe => recipe.category === categoryId);
+            
+            categoryRecipes.forEach(recipe => {
+                const recipeCard = document.createElement('div');
+                recipeCard.className = 'recipe-card';
+                recipeCard.innerHTML = `
+                    <img src="${recipe.image}" alt="${recipe.title}" class="recipe-image">
+                    <div class="recipe-content">
+                        <h3 class="recipe-title">${recipe.title}</h3>
+                        <p class="recipe-description">${recipe.description}</p>
+                        <div class="recipe-meta-small">
+                            <span><i class="fas fa-clock"></i> ${recipe.time}</span>
+                            <span><i class="fas fa-user-friends"></i> ${recipe.servings}</span>
+                            <span><i class="fas fa-signal"></i> ${recipe.difficulty}</span>
+                        </div>
+                    </div>
+                `;
+                
+                categoryGallery.appendChild(recipeCard);
+            });
+        }
+
+        // Show categories section
+        function showCategories() {
+            // Hide all category pages
+            document.querySelectorAll('.category-page').forEach(page => {
+                page.classList.remove('active');
+            });
+            
+            // Scroll to categories section
+            document.getElementById('categories').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Initialize the page when DOM is loaded
+        document.addEventListener('DOMContentLoaded', init);
+    </script>
+</body>
+</html>
